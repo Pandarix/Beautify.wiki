@@ -1,4 +1,3 @@
-## Mod features
 ### Hanging flowerpots
 ### Rope
 ### Picture frames
