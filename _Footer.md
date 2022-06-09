@@ -1,1 +1,1 @@
-Mod created by ["_Pandarix_"](https://github.com/Pandarix) | Thanks to Dunkellicht for motivation and inspiration
+Mod created by [_Pandarix_](https://github.com/Pandarix) | Thanks to Dunkellicht for motivation and inspiration
