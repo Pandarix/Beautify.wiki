@@ -31,10 +31,35 @@ Blinds are connectable Blocks that are available in all Vanilla Wood Varieties +
 
 ![](https://i.imgur.com/htMQxNO.png)
 
-Upon closing a blind, per default, it searches for the topmost blind and closes all neighbors in a radius (default: 6 Blocks). - to change see config
+Upon closing a blind, per default, it searches for the topmost blind and closes all neighbors in a radius (default: 6 Blocks). - to change [see config](https://github.com/Pandarix/Beautify/wiki/All-you-need-to-know#config)
+
+Closed Blinds will look like the Blinds in the top right.
+
+**Recipe**
+
+![Blinds Recipe](https://i.imgur.com/biSgxOS.png)
 
 ## Bookstacks
+Bookstacks are a nice addition to any shelf or desk. But they also **provide Enchantment Table Power** the same way Shelves do!
+
+![Book Stack Models](https://i.imgur.com/g7yM3gg.png)
+
+You can easily **switch between the models** by Shift-Right-clicking.
+
+**Recipe**
+
+![Book Stack Recipe](https://i.imgur.com/ZNch3PX.png)
 
 ## Rope
-Rope
+
+Rope can be used much like chains. They are a nice way to hang Hanging Pots lower.
+
+Rope is climbable from all 4 faces.
+
+![Rope Example](https://i.imgur.com/Kwkajo5.png)
+
+**Recipe**
+
+![Rope Recipe](https://i.imgur.com/garqEoG.png)
+
 # Config
