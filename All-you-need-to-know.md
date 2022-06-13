@@ -31,7 +31,7 @@ Blinds are connectable Blocks that are available in all Vanilla Wood Varieties +
 
 ![](https://i.imgur.com/htMQxNO.png)
 
-Upon closing a blind, per default, it searches for the topmost blind and closes all neighbors in a radius (default: 6 Blocks). - to change [see config](https://github.com/Pandarix/Beautify/wiki/All-you-need-to-know#config)
+Upon closing a blind, per default, it searches for the topmost blind and closes all neighbors in a radius (default: 6 Blocks). - to change [see config](https://github.com/Pandarix/Beautify/wiki/Config)
 
 Closed Blinds will look like the Blinds in the top right.
 
