@@ -61,3 +61,15 @@ Rope is climbable from all 4 faces.
 **Recipe**
 
 ![Rope Recipe](https://i.imgur.com/garqEoG.png)
+
+## Light Bulbs
+
+Light bulbs are one type of light source that will be added to give more variety to your lighting.
+
+The bulbs are toggleable via Rightclick.
+
+![Light Bulb Example](https://i.imgur.com/neN9VQu.jpg)
+
+**Recipe**
+
+![Light Bulb Recipe](https://i.imgur.com/ROj17k5.jpg)
