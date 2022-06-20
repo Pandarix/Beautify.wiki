@@ -14,6 +14,7 @@ Hanging Flower Pots with Glowberries or Glow Lichen glow in the dark!
 **Crafting Recipe:**
 
 ![Hanging Flower Pot Recipe](https://i.imgur.com/1K7DYe0.png)
+This crafting recipe requires [Rope](https://github.com/Pandarix/Beautify/wiki/All-you-need-to-know#rope)
 
 ## Picture frames
 Picture Frames are available in all Vanilla Wood Varieties + Quartz.
