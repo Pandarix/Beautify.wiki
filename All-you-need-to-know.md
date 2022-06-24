@@ -65,12 +65,49 @@ Rope is climbable from all 4 faces.
 
 ## Light Bulbs
 
-Light bulbs are one type of light source that will be added to give more variety to your lighting.
+Light bulbs are one type of light source that will be added to give more variety to your lighting. They give off an industrial and modern vibe.
 
 The bulbs are toggleable via Rightclick.
 
-![Light Bulb Example](https://i.imgur.com/neN9VQu.jpg)
+![Light Bulb Example](https://i.imgur.com/ESRaSFb.png)
 
 **Recipe**
 
 ![Light Bulb Recipe](https://i.imgur.com/ROj17k5.jpg)
+
+## Candelabras
+
+Candelabras are a new way of using your candles. They are perfectly suited for any medieval or older build and are available in every dyeable color!
+
+They can be extinguished when Rightclicked on and turned back on when using a flint and steel.
+
+![Candelabra Example](https://i.imgur.com/T7JgqpI.png)
+
+**Recipe**
+
+![Candelabra Recipe](https://i.imgur.com/Ae1vutB.png)
+
+## Glowstone Essence Lamp
+
+Glowstone Essence Lamp provide you with a jar. This jar can be filled with Glowstone Dust up to a maximum of 3.
+
+As a result, this lamp is able to have 3 different particle densities and light levels based off of its fill value.
+The particles give off a mystical vibe and look beautiful at night.
+
+![Jar Example](https://i.imgur.com/OJRTi2s.png)
+
+**Recipe**
+
+![Jar Recipe](https://i.imgur.com/OyYa4Td.png)
+
+## Bamboo Lantern
+
+Bamboo Lanters have a traditional feel that suit tropical or low-tech places.
+
+They can be toggled via Rightclick.
+
+![Bamboo Example](https://i.imgur.com/ILRysEt.png)
+
+**Recipe**
+
+![Bamboo Recipe](https://i.imgur.com/3snts6Q.png)
