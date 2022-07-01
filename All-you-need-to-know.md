@@ -1,4 +1,4 @@
-# Features
+# Deco
 ## Hanging flowerpots
 These Flower Pots can be standing like normal Flower Pots or hung from a block.
 
@@ -63,6 +63,7 @@ Rope is climbable from all 4 faces.
 
 ![Rope Recipe](https://i.imgur.com/garqEoG.png)
 
+# Light Sources
 ## Light Bulbs
 
 Light bulbs are one type of light source that will be added to give more variety to your lighting. They give off an industrial and modern vibe.
