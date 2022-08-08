@@ -25,7 +25,7 @@ You can easily **switch between the motives** by Shift-Right-clicking. All 16x16
 
 **Crafting Recipe**
 
-![Picture Frames Recipe](https://i.imgur.com/BpsWX99.png)
+![Picture Frames Recipe](https://i.imgur.com/6qwSspy.png)
 
 ## Blinds
 Blinds are connectable Blocks that are available in all Vanilla Wood Varieties + Iron.
