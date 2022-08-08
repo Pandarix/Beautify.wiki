@@ -63,12 +63,27 @@ Rope is climbable from all 4 faces.
 
 ![Rope Recipe](https://i.imgur.com/garqEoG.png)
 
+## Lattices
+
+Lattices can be placed on a wall or on the ceiling. They can be climbed like ladders.
+
+Right-click with
+Rose Bushes, Sunflowers, Peonies, Lilacs, Vines, Weeping Vines, Twisting Vines, Glow Lichen
+to insert them into the lattices.
+Plants like vines do not spread on lattices.
+
+![Lattice Example](https://i.imgur.com/fWu3iT1.png)
+
+**Recipe**
+
+![Lattice Recipe](https://i.imgur.com/KZXXorz.png)
+
 # Light Sources
 ## Light Bulbs
 
 Light bulbs are one type of light source that will be added to give more variety to your lighting. They give off an industrial and modern vibe.
 
-The bulbs are toggleable via Rightclick.
+The bulbs are toggleable via Right-click.
 
 ![Light Bulb Example](https://i.imgur.com/ESRaSFb.png)
 
@@ -105,7 +120,7 @@ The particles give off a mystical vibe and look beautiful at night.
 
 Bamboo Lanters have a traditional feel that suit tropical or low-tech places.
 
-They can be toggled via Rightclick.
+They can be toggled via Right-click.
 
 ![Bamboo Example](https://i.imgur.com/ILRysEt.png)
 
