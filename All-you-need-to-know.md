@@ -89,7 +89,7 @@ The bulbs are toggleable via Right-click.
 
 **Recipe**
 
-![Light Bulb Recipe](https://i.imgur.com/ROj17k5.jpg)
+![Light Bulb Recipe](https://i.imgur.com/4WWUWEM.png)
 
 ## Candelabras
 
@@ -101,7 +101,7 @@ They can be extinguished when Rightclicked on and turned back on when using a fl
 
 **Recipe**
 
-![Candelabra Recipe](https://i.imgur.com/Ae1vutB.png)
+![Candelabra Recipe](https://i.imgur.com/IQ1vJSt.png)
 
 ## Glowstone Essence Lamp
 
@@ -114,7 +114,7 @@ The particles give off a mystical vibe and look beautiful at night.
 
 **Recipe**
 
-![Jar Recipe](https://i.imgur.com/OyYa4Td.png)
+![Jar Recipe](https://i.imgur.com/oEBECX0.png)
 
 ## Bamboo Lantern
 
@@ -126,4 +126,4 @@ They can be toggled via Right-click.
 
 **Recipe**
 
-![Bamboo Recipe](https://i.imgur.com/3snts6Q.png)
+![Bamboo Recipe](https://i.imgur.com/UliBi5j.png)
