@@ -38,7 +38,7 @@ Closed Blinds will look like the Blinds in the top right.
 
 **Recipe**
 
-![Blinds Recipe](https://i.imgur.com/biSgxOS.png)
+![Blinds Recipe](https://i.imgur.com/DGQNvjM.png)
 
 ## Bookstacks
 Bookstacks are a nice addition to any shelf or desk. But they also **provide Enchantment Table Power** the same way Shelves do!
