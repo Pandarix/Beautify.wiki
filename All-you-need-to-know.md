@@ -49,7 +49,7 @@ You can easily **switch between the models** by Shift-Right-clicking.
 
 **Recipe**
 
-![Book Stack Recipe](https://i.imgur.com/ZNch3PX.png)
+![Book Stack Recipe](https://i.imgur.com/qXGZ3U5.png)
 
 ## Rope
 
