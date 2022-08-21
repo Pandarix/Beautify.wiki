@@ -5,7 +5,11 @@ These Flower Pots can be standing like normal Flower Pots or hung from a block.
 ![Hanging Flower Pot Variants](https://i.imgur.com/cAHgvHl.png)
 As seen above, Hanging Flower Pots not only have models for every Vanilla flower, but also for double-tall flowers and more!
 
-Right-clicking flowerpots with Bone Meal gives you a **1/3 chance to duplicate the content**, which makes a renewable source of 1-tall flowers etc.!
+Right-clicking flowerpots with Bone Meal makes them grow and be more droopy if there is space under it (fences etc. also work).
+
+![](https://i.imgur.com/h8L6tHu.png)
+
+Shearing grown plants gives you part of the plant and clips the plant back to its ungrown stage, providing a renewable source of 1 tall flowers etc.
 
 Hanging Flower Pots with Glowberries or Glow Lichen glow in the dark!
 
