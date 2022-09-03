@@ -131,3 +131,46 @@ They can be toggled via Right-click.
 **Recipe**
 
 ![Bamboo Recipe](https://i.imgur.com/UliBi5j.png)
+
+# Villagers
+
+![botanist villager](https://i.imgur.com/XMOQuOu.png)
+
+The botanist Villager is added to minecraft villages with their own house (there are different biome variants).
+You can configure the botanist house spawn frequency in villages in the [config](https://github.com/Pandarix/Beautify/wiki/Config).
+
+![botanist house](https://i.imgur.com/4YUyvfN.png)
+
+**The botanist villager trades the following:**
+
+_Lvl 1_
+
+* Hanging Pots
+* Flower Pots
+* Vines
+
+_Lvl 2_
+
+* All forms of lattices
+* Big/ Small Dripleaves
+
+_Lvl 3_
+
+* Lily Pads
+* Spore Blossoms
+
+_Lvl 4_
+
+* Moss Blocks
+* Flowering Azalea
+
+_Lvl 5_
+
+* Rooted Dirt
+* Hanging Roots
+
+The trades make hard to get deco Blocks like Dripleaves or hard to farm Blocks like Rooted Dirt easy to get, so that you don't have to hold back while creating ^^. The botanists' workstation is the Botanist Workbench.
+
+**Recipe**
+
+![botanist workbench recipe](https://i.imgur.com/dkoK14g.png)
