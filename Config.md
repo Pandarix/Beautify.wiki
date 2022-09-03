@@ -18,3 +18,8 @@ If opensFromRoot is true, the Mod will search for the Blind that is the topmost 
 For example, if you click the Blinds at that Block, they will close from the top like this:
 
 ![click](https://i.imgur.com/EZHuDAU.png) ![Open](https://i.imgur.com/IFeOs19.png)
+
+## botanistSpawnWeight
+The value of botanistSpawnWeight dictates the chance of a botanist house spawning in a generated village.
+The default value is 2 but you can change that value to your liking. Personally, I wouldn't increase that value.
+With the default value I've seen a house generate in more than half of the villages. Increasing the value though, may lead to multiple botanist houses spawning in the same village, so be careful.
